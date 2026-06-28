@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "updated": "2026-06-27",
+  "hashes": [
+    {
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663c55fb39bbe5b3542ff514b08ef947",
+      "name": "EICAR-Test-File",
+      "severity": "test"
+    }
+  ],
+  "patterns": [
+    {
+      "name": "Suspicious-PowerShell-Encoded",
+      "bytes": "504F5745525348454C4C",
+      "severity": "medium"
+    },
+    {
+      "name": "Suspicious-cmd-exec",
+      "bytes": "636D642E657865",
+      "severity": "low"
+    }
+  ],
+  "extensions": [
+    ".scr",
+    ".pif",
+    ".hta",
+    ".vbs",
+    ".vbe",
+    ".js",
+    ".jse",
+    ".wsf",
+    ".wsh",
+    ".msi",
+    ".bat",
+    ".cmd",
+    ".ps1",
+    ".dll",
+    ".com"
+  ]
+}
